@@ -15,6 +15,7 @@ The goal of this project is to build an end-to-end Machine Learning pipeline to 
 ## 👥 Team Members
 - **Mohamed Abozied** ([@MohamedAbozied11](https://github.com/MohamedAbozied11))
 - **Osama Mohamed** ([@EngOsamaMohamed](https://github.com/EngOsamaMohamed))
+- **Eng. Atemam** ([@engatemam](https://github.com/engatemam))
 
 ---
 
