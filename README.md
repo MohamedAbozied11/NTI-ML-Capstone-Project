@@ -78,7 +78,6 @@ The goal of this project is to build an end-to-end Machine Learning pipeline to 
 
 ```
 ├── NTI_ML_Capstone_Project_Classification.ipynb  # Primary complete end-to-end notebook
-├── Data_Inspection_and_Target_Distribution.ipynb # Stage 1 Inspection sub-notebook
 ├── ai4i2020.csv                                   # Dataset file
 ├── requirements.txt                              # Required Python dependencies
 ├── .gitignore                                    # Git ignore rules
@@ -91,8 +90,8 @@ The goal of this project is to build an end-to-end Machine Learning pipeline to 
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
-   cd YOUR_REPO_NAME
+   git clone https://github.com/MohamedAbozied11/NTI-ML-Capstone-Project.git
+   cd NTI-ML-Capstone-Project
    ```
 
 2. **Install required packages:**
