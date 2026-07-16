@@ -97,8 +97,8 @@ The goal of this project is to build an end-to-end Machine Learning pipeline to 
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/MohamedAbozied11/NTI-ML-Capstone-Project.git
-   cd NTI-ML-Capstone-Project
+   git clone https://github.com/MohamedAbozied11/Predictive-Maintenance-Machine-Learning-Classification.git
+   cd Predictive-Maintenance-Machine-Learning-Classification
    ```
 
 2. **Install required packages:**
