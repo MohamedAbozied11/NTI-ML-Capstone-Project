@@ -1,0 +1,23 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Temporary run outputs
+test_run.ipynb
+test_diabetes_run.ipynb
+test_ai4i_run.ipynb
+*.tmp
+
+# VS Code settings
+.vscode/
